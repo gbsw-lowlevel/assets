@@ -1,0 +1,6 @@
+# 텍스트는 LF로 고정하고, 바이너리 에셋은 변환·병합하지 않는다.
+* text=auto eol=lf
+
+*.png binary
+*.ico binary
+*.pdf binary

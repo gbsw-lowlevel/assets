@@ -1,0 +1,7 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 배포용 ZIP은 git archive로 만들고 커밋하지 않는다.
+*.zip
