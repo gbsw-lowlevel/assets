@@ -4,3 +4,6 @@
 *.png binary
 *.ico binary
 *.pdf binary
+
+# brand/web/은 붙여 넣는 용도의 짧은 예시라서 저장소 언어 통계에서 뺀다.
+brand/web/** linguist-detectable=false

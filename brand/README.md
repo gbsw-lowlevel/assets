@@ -5,7 +5,7 @@
 
 # 브랜드 가이드
 
-동아리 자료를 만들 때는 이 가이드에 맞춰 로고, 프로필 이미지, 파비콘, 색상, 글꼴을 씁니다.
+동아리 자료를 만들 때는 이 가이드에 맞춰 로고, 배너, 프로필 이미지, 파비콘, 색상, 글꼴을 씁니다.
 제목에 (권장)이 붙은 항목은 상황에 맞게 조정해도 됩니다.
 에셋을 쓰기 전에는 [사용 규칙](#사용-규칙)을 확인해 주세요.
 
@@ -21,18 +21,26 @@
 | GitHub 조직 프로필 등 가로형 배너 | [밝은 배경](banner/banner-light.svg) · [어두운 배경](banner/banner-dark.svg) (1280×256) |
 | 포스터, 발표 자료, 문서 | [`logo/svg/`](logo/svg/)의 `horizontal-*.svg` 또는 `vertical-*.svg` |
 | 정사각형 공간, 아이콘 | [`logo/svg/`](logo/svg/)의 `symbol-*.svg` |
-| 24px 이하로 표시 | [`logo/small/`](logo/small/) |
+| 24px 이하로 표시 | [`logo/small/`](logo/small/) (16, 20, 24px용 SVG와 PNG) |
 | SVG를 지원하지 않는 곳 | [`logo/png/`](logo/png/)에서 파일명이 같은 PNG |
-| GitHub, Discord, 인스타그램의 Low Level 계정 프로필 | [`logo/profile/`](logo/profile/)의 `avatar-light` 또는 `avatar-dark` (SVG, 512px PNG) |
+| Low Level의 GitHub, Discord, 인스타그램 프로필 | [`logo/profile/`](logo/profile/)의 `avatar-light` 또는 `avatar-dark` (SVG, 512px PNG) |
 | 웹사이트 파비콘 | [`logo/favicon/`](logo/favicon/)과 [`web/head.html`](web/head.html) |
 
 되도록 SVG를 써 주세요.
 
 ## 로고
 
-| 가로형 `horizontal` | 세로형 `vertical` | 심벌 `symbol` |
-|---|---|---|
-| <picture><source media="(prefers-color-scheme: dark)" srcset="logo/svg/horizontal-dark.svg"><img alt="가로형" src="logo/svg/horizontal-light.svg" width="240"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="logo/svg/vertical-dark.svg"><img alt="세로형" src="logo/svg/vertical-light.svg" width="140"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="logo/svg/symbol-dark.svg"><img alt="심벌" src="logo/svg/symbol-light.svg" width="72"></picture> |
+가로형 `horizontal`
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="logo/svg/horizontal-dark.svg"><img alt="가로형" src="logo/svg/horizontal-light.svg" width="240"></picture>
+
+세로형 `vertical`
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="logo/svg/vertical-dark.svg"><img alt="세로형" src="logo/svg/vertical-light.svg" width="140"></picture>
+
+심벌 `symbol`
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="logo/svg/symbol-dark.svg"><img alt="심벌" src="logo/svg/symbol-light.svg" width="72"></picture>
 
 워드마크는 Outfit Bold 700에 자간 -0.01em을 적용한 뒤 벡터로 변환했습니다.
 글자를 직접 입력해 재현하지 말고 제공된 파일을 써 주세요.
@@ -73,7 +81,7 @@
 | 가로형 `horizontal-*` | 약 2.69% |
 | 세로형 `vertical-*` | 약 3.43% |
 | 심벌 `symbol-*` | 약 18.19% |
-| 소형 심벌 `logo/small/` | 18.75% |
+| 소형 심벌 `logo/small/` | 16px 18.75%, 20px 20%, 24px 약 20.83% |
 
 ### 최소 크기 (권장)
 
@@ -85,7 +93,8 @@
 
 표의 크기는 화면 기준입니다.
 24px 이하에서는 `logo/svg/`의 심벌을 줄이지 말고 `logo/small/`의 심벌을 써 주세요.
-16, 20, 24px에서도 또렷하게 보이도록 다듬었습니다.
+파일명 끝의 `-16`, `-20`, `-24`를 보고 표시 크기에 맞는 파일을 고르세요.
+각 크기의 픽셀 격자에 맞춰 다듬어서 또렷하게 보입니다.
 프로필에는 `logo/profile/`, 파비콘에는 `logo/favicon/`의 전용 파일을 씁니다.
 
 인쇄용 로고의 최소 크기는 인쇄 방식과 소재에 따라 정합니다.
@@ -109,9 +118,9 @@
 
 | 이름 | HEX | 쓰는 곳 |
 |---|---|---|
-| Ink | `#191816` | 글자, 어두운 배경 |
-| Cream | `#FAF7EF` | 밝은 배경, 어두운 배경 위 글자 |
-| Orange | `#E95329` | 심벌 윗면, 일부 강조 요소 |
+| <img alt="" src="color/ink.svg" width="16" height="16"> Ink | `#191816` | 글자, 어두운 배경 |
+| <img alt="" src="color/cream.svg" width="16" height="16"> Cream | `#FAF7EF` | 밝은 배경, 어두운 배경 위 글자 |
+| <img alt="" src="color/orange.svg" width="16" height="16"> Orange | `#E95329` | 심벌 윗면, 일부 강조 요소 |
 
 밝은 배경에서는 작은 본문 글자나 링크에 Orange를 쓰지 않습니다.
 
