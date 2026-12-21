@@ -3,7 +3,7 @@
   <img alt="Low Level" src="logo/svg/horizontal-light.svg" width="360">
 </picture>
 
-# Low Level 브랜드 가이드
+# 브랜드 가이드
 
 동아리 자료를 만들 때는 이 가이드에 맞춰 로고, 프로필 이미지, 파비콘, 색상, 글꼴을 씁니다.
 제목에 (권장)이 붙은 항목은 상황에 맞게 조정해도 됩니다.

@@ -3,13 +3,9 @@
   <img alt="Low Level" src="brand/logo/svg/horizontal-light.svg" width="360">
 </picture>
 
-# Low Level 에셋
+# 에셋
 
 경북소프트웨어마이스터고등학교 전공동아리 Low Level의 공개 에셋 저장소입니다.
-
-Low Level에서는 실습으로 개발의 기초를 익힙니다.
-도구를 쓰는 법에서 그치지 않고 내부 작동 원리까지 공부합니다.
-스스로 배우고 문제를 해결하는 개발자가 되는 게 목표입니다.
 
 ## 구성
 
