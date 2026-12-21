@@ -18,6 +18,7 @@
 
 | 용도 | 파일 |
 |---|---|
+| GitHub 조직 프로필 등 가로형 배너 | [밝은 배경](banner/banner-light.svg) · [어두운 배경](banner/banner-dark.svg) (1280×256) |
 | 포스터, 발표 자료, 문서 | [`logo/svg/`](logo/svg/)의 `horizontal-*.svg` 또는 `vertical-*.svg` |
 | 정사각형 공간, 아이콘 | [`logo/svg/`](logo/svg/)의 `symbol-*.svg` |
 | 24px 이하로 표시 | [`logo/small/`](logo/small/) |
